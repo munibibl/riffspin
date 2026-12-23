@@ -1,0 +1,12 @@
+RiffSpin 0.11 for Android
+Free licence for the proprietary app
+
+The rights holder grants you a free, non-exclusive licence to install and
+use this version of the app on devices you control. You may share the
+official download link. This licence grants no other rights to modify,
+resell or redistribute the proprietary software. Rights granted by
+applicable law, separate licences and distribution platform terms remain
+unaffected. The publisher claims no rights in your music or recordings.
+Third-party software and sounds retain their own licences.
+
+See THIRD-PARTY-NOTICES.txt for bundled components and music.
