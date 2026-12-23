@@ -4,7 +4,7 @@
 
 Make your first DJ mix on Android. Start two records, scratch one with your finger and build a drum pattern that keeps playing as you fade between them. You can try it all offline, with no account, music library or extra gear.
 
-**The first Android beta is in preparation.** The APK and installation guide will appear here when the build is ready.
+**[Download the Android beta · 0.11 APK](https://github.com/munibibl/riffspin/releases/download/v0.11/RiffSpin-0.11-arm64.apk)** · [Release notes and checksums](https://github.com/munibibl/riffspin/releases/tag/v0.11) · [Install guide](#install-on-android)
 
 Free · No ads · Android 10 or later with 64-bit ARM support · Designed for tablets, playable on phones
 
@@ -38,6 +38,14 @@ Try the transition again. This time, leave a gap in your beat and fill it with a
 **Find a fresh groove.** Tap a record name and open **Records + Loops**. Browse 300 free tracks from [WSOS](https://wsos.app/music). Two are included offline. Tap a track with a cloud icon to download it. For shorter sounds, explore **Loops**. Leave online searches and downloads to a grown-up.
 
 > **Online loop search uses [Openverse](https://docs.openverse.org/terms_of_service.html).** Openverse has neither endorsed nor certified this app. The audio previews come from Freesound.
+
+## Install on Android
+
+1. Download [RiffSpin-0.11-arm64.apk](https://github.com/munibibl/riffspin/releases/download/v0.11/RiffSpin-0.11-arm64.apk) and [SHA256SUMS](https://github.com/munibibl/riffspin/releases/download/v0.11/SHA256SUMS). Check the APK’s SHA-256 against its entry in that file. The ZIP and tar.gz archives contain this page and its assets.
+2. Open the APK on an Android 10+ device with `arm64-v8a` support. If prompted, allow installs from the app you used to open the file, then turn that permission off after installation. Keep Android security checks enabled.
+3. Look for **Music Studio** in the app drawer. The package ID is `studio.riffspin.dj`. Start in landscape for the most room on a phone.
+
+**Updating?** Install a newer signed APK over the existing installation. If Android reports a signature conflict, stop and [ask for help](https://github.com/munibibl/riffspin/issues). Uninstalling or clearing storage can erase your saved beats and parts.
 
 ## Tell us how it plays
 
