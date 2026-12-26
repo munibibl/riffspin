@@ -1,6 +1,6 @@
 # RiffSpin privacy notice
 
-Android beta 0.11 · Package `studio.riffspin.dj` · Android label **Music Studio**
+Android beta 0.12 · Package `studio.riffspin.dj` · Android label **RiffSpin**
 
 ## Playing and saving
 
@@ -12,7 +12,8 @@ RiffSpin stores settings, saved beats and instrument parts on your device. To pl
 
 - **My Music → Open file…** lets you choose one audio file in the Android file picker. A cloud storage provider you choose may use its own network service. Android can remember permissions for individual files and folders.
 - **Show music on this device** requests access to the Android audio library. On older Android versions this may appear as storage access. The app uses the device index to display and search your audio files and show available artwork.
-- **Track details** uses the Android notification access permission for **Player controls**. This broad permission lets the app find active media sessions, display details such as track titles, artwork and queues, and send playback commands. The app does not process notification messages. You can play the built-in instruments without granting this access.
+- **Standard** sends media button commands through Android without access to notifications.
+- **Extended** offers the same basic controls. Its optional **Track details** feature uses the Android notification access permission for **Player controls**. This broad permission lets the app find active media sessions, display details such as track titles, artwork and queues, and send playback commands. The app does not process notification messages. You can play the built-in instruments without granting this access.
 
 You can revoke library and notification permissions in Android settings. Previously granted file access and local copies may remain. Clearing the app cache removes cached audio. Clearing app storage or uninstalling the app can permanently erase saved parts, settings and recent choices. Original music files remain with their provider.
 

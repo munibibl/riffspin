@@ -1,4 +1,4 @@
-Third-party notices · Android build 0.11
+Third-party notices · Android build 0.12
 
 Online loop search uses Openverse. Openverse has neither endorsed nor certified this app.
 https://docs.openverse.org/terms_of_service.html
